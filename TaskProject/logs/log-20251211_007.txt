@@ -1,0 +1,48 @@
+2025-12-11 00:38:17.305 +02:00 [INF] Starting TaskProject Orders API
+2025-12-11 00:38:58.168 +02:00 [INF] Order created successfully with ID: "f75d676c-ab24-42e9-a7f6-735d50eff3c6"
+2025-12-11 00:38:58.181 +02:00 [INF] Order created with ID: "f75d676c-ab24-42e9-a7f6-735d50eff3c6"
+2025-12-11 00:39:12.802 +02:00 [ERR] Error setting cache for key: order:f75d676c-ab24-42e9-a7f6-735d50eff3c6
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s). ConnectTimeout, command=HMSET, timeout: 5000, inst: 0, qu: 1, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Idle, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 2, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: DESKTOP-3HDMMLQ(SE.Redis-v2.8.16.12844), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=0,Free=32767,Min=12,Max=32767), POOL: (Threads=6,QueuedItems=0,CompletedItems=486,Timers=8), v: 2.8.16.12844 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.SetImplAsync(String key, ReadOnlySequence`1 value, DistributedCacheEntryOptions options, CancellationToken token)
+   at TaskProject.AppServices.Cache.CacheService.SetAsync[T](String key, T value, Int32 ttlMinutes) in C:\Users\ESG\Desktop\ZeyadTask\TaskProject\AppServices\Cache\CacheService.cs:line 50
+2025-12-11 00:39:12.839 +02:00 [INF] Order created successfully: "f75d676c-ab24-42e9-a7f6-735d50eff3c6"
+2025-12-11 00:39:52.317 +02:00 [INF] Retrieved 1 orders
+2025-12-11 00:40:09.911 +02:00 [ERR] Error getting cache for key: order:f75d676c-ab24-42e9-a7f6-735d50eff3c6
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s). ConnectTimeout, command=HMGET, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Initializing, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 3, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: DESKTOP-3HDMMLQ(SE.Redis-v2.8.16.12844), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=0,Free=32767,Min=12,Max=32767), POOL: (Threads=6,QueuedItems=0,CompletedItems=827,Timers=6), v: 2.8.16.12844 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Microsoft.Extensions.Caching.Distributed.DistributedCacheExtensions.GetStringAsync(IDistributedCache cache, String key, CancellationToken token)
+   at TaskProject.AppServices.Cache.CacheService.GetAsync[T](String key) in C:\Users\ESG\Desktop\ZeyadTask\TaskProject\AppServices\Cache\CacheService.cs:line 20
+2025-12-11 00:40:15.803 +02:00 [ERR] Error setting cache for key: order:f75d676c-ab24-42e9-a7f6-735d50eff3c6
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s). ConnectTimeout, command=HMSET, timeout: 5000, inst: 0, qu: 1, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Initializing, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 5, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: DESKTOP-3HDMMLQ(SE.Redis-v2.8.16.12844), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=0,Free=32767,Min=12,Max=32767), POOL: (Threads=6,QueuedItems=0,CompletedItems=862,Timers=7), v: 2.8.16.12844 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.SetImplAsync(String key, ReadOnlySequence`1 value, DistributedCacheEntryOptions options, CancellationToken token)
+   at TaskProject.AppServices.Cache.CacheService.SetAsync[T](String key, T value, Int32 ttlMinutes) in C:\Users\ESG\Desktop\ZeyadTask\TaskProject\AppServices\Cache\CacheService.cs:line 50
+2025-12-11 00:40:15.819 +02:00 [INF] Order "f75d676c-ab24-42e9-a7f6-735d50eff3c6" retrieved from database and cached
+2025-12-11 00:40:28.912 +02:00 [INF] Order deleted successfully with ID: "f75d676c-ab24-42e9-a7f6-735d50eff3c6"
+2025-12-11 00:40:34.828 +02:00 [ERR] Error removing cache for key: order:f75d676c-ab24-42e9-a7f6-735d50eff3c6
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s). ConnectTimeout, command=DEL, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Initializing, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 6, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: DESKTOP-3HDMMLQ(SE.Redis-v2.8.16.12844), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=0,Free=32767,Min=12,Max=32767), POOL: (Threads=6,QueuedItems=0,CompletedItems=972,Timers=6), v: 2.8.16.12844 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.RemoveAsync(String key, CancellationToken token)
+   at TaskProject.AppServices.Cache.CacheService.RemoveAsync(String key) in C:\Users\ESG\Desktop\ZeyadTask\TaskProject\AppServices\Cache\CacheService.cs:line 64
+2025-12-11 00:40:34.845 +02:00 [INF] Order "f75d676c-ab24-42e9-a7f6-735d50eff3c6" deleted from database and cache
+2025-12-11 00:40:34.847 +02:00 [INF] Order deleted successfully: "f75d676c-ab24-42e9-a7f6-735d50eff3c6"
+2025-12-11 00:40:57.869 +02:00 [ERR] Error getting cache for key: order:f75d676c-ab24-42e9-a7f6-735d50eff3c6
+StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s). ConnectTimeout, command=HMGET, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 7, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: DESKTOP-3HDMMLQ(SE.Redis-v2.8.16.12844), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=1,Free=32766,Min=12,Max=32767), POOL: (Threads=6,QueuedItems=0,CompletedItems=1090,Timers=5), v: 2.8.16.12844 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Microsoft.Extensions.Caching.Distributed.DistributedCacheExtensions.GetStringAsync(IDistributedCache cache, String key, CancellationToken token)
+   at TaskProject.AppServices.Cache.CacheService.GetAsync[T](String key) in C:\Users\ESG\Desktop\ZeyadTask\TaskProject\AppServices\Cache\CacheService.cs:line 20
+2025-12-11 00:40:57.891 +02:00 [WRN] Order "f75d676c-ab24-42e9-a7f6-735d50eff3c6" not found
+2025-12-11 00:40:57.894 +02:00 [WRN] Order not found: "f75d676c-ab24-42e9-a7f6-735d50eff3c6"
+2025-12-11 00:41:09.158 +02:00 [INF] Retrieved 0 orders
+2025-12-11 00:41:11.255 +02:00 [INF] Retrieved 0 orders
+2025-12-11 00:41:16.908 +02:00 [INF] Retrieved 0 orders
